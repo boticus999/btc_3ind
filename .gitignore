@@ -1,0 +1,8 @@
+anaconda_projects/
+.ipynb_checkpoints
+btc_kaggle/
+.env
+__pycache__/
+long_short/
+tgram_scraper/
+venv/
