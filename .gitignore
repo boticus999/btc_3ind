@@ -1,8 +1,46 @@
-anaconda_projects/
-.ipynb_checkpoints
-btc_kaggle/
-.env
+# Виртуальные окружения
+venv/
+env/
+.anaconda/
+.anaconda_projects/
 __pycache__/
+.ipynb_checkpoints/
+
+# Конфиденциальные данные
+.env
+*.env
+*.secret
+*.key
+*.pem
+*.p12
+*.crt
+*.db
+*.sqlite3
+
+# Squash-репозитории и внешние каталоги
+btc_kaggle/
 long_short/
 tgram_scraper/
-venv/
+squash_*/
+external_*/
+third_party_*/
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.idea/
+.vscode/
