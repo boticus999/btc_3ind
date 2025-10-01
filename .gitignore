@@ -44,3 +44,9 @@ npm-debug.log*
 # IDE
 .idea/
 .vscode/
+/anaconda_projects/
+/btc_kaggle/
+/long_short/
+/tgram_scraper/
+/bitcoin-longshort-ratio-binance-futures.zip
+/lsr.py
